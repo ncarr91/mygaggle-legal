@@ -1,6 +1,6 @@
 # My Gaggle — Privacy Policy
 
-_Last updated: November 29, 2026_
+_Last updated: November 30, 2026_
 
 My Gaggle helps you keep track of your animals' care. It is built so that your information stays yours.
 
@@ -25,7 +25,7 @@ When you first open My Gaggle we ask whether you'd like to share anonymous count
 - Which report ranges (Week, Month, 6 months, Year) and Household cards were shown or tapped (counts only)
 - Where you log care from: iPhone, iPad, Apple Watch, a widget or Siri, and how often you tap Undo (counts only)
 - Taps on Household features, and whether a plan purchase was started, finished or cancelled (never the price, never who you are)
-- Rough household shape, like "2–3 pets, a cat and a dog" or "1 adult and 1 sitter", which plan you're on, and whether you share with your household
+- Roughly who and what is in your Gaggle, like "2–3 pets, a cat and a dog" or "1 adult and 1 sitter", which plan you're on, and whether you share your Gaggle with others
 - Whether you joined or left someone's Gaggle, and how long your role took to arrive, in ranges
 - What's set up, yes or no only: features like a feeding schedule, a widget, the Apple Watch app, notifications (and roughly how many are waiting), your icon and reminder settings, and whether you store your data in iCloud or on this device
 - How your screen is set: Light or Dark, default or larger text, the color you picked for the app, and accessibility options like VoiceOver (on or off only)
@@ -41,7 +41,7 @@ When you first open My Gaggle we ask whether you'd like to share anonymous count
 - When you start, finish or cancel a plan purchase: which step, which plan and which locked feature led there (never the price, never who you are)
 - When the Household screen opens, at most once a day for each locked feature: which one
 
-How it works: sharing is opt-in. Taps are counted on your device, and at most once every 7 days the app sends one summary of those counts, then resets them. Apart from the summary, the four small notes above go when they happen (the daily one at most once a day), each with the same random ID and only the fixed words listed; they let us count how many people use the app each day and how many are new. TelemetryDeck sees when each one arrives, so the days a random ID was active can be seen, but not who you are. The "how soon you first tried something" ranges stay on your device between summaries and are deleted when you turn sharing off. The day you installed the app never leaves your device. Numbers of pets are sent only as ranges ("1", "2-3", "4-9", "10-24", "25+") household members as ("1", "2-3", "4+"), and each kind of helper (adult, helper, sitter, viewer) as ("0", "1", "2+"). Only cats, dogs and horses are named; every other kind of animal is sent as "other". The summary is tied to a random ID created on your device; it is not linked to you, your Apple Account or your device, is replaced every 90 days, and is replaced again if you turn sharing off and back on.
+How it works: sharing is opt-in. Taps are counted on your device, and at most once every 7 days the app sends one summary of those counts, then resets them. Apart from the summary, the four small notes above go when they happen (the daily one at most once a day), each with the same random ID and only the fixed words listed; they let us count how many people use the app each day and how many are new. TelemetryDeck sees when each one arrives, so the days a random ID was active can be seen, but not who you are. The "how soon you first tried something" ranges stay on your device between summaries and are deleted when you turn sharing off. The day you installed the app never leaves your device. Numbers of pets are sent only as ranges ("1", "2-3", "4-9", "10-24", "25+") people in the Gaggle as ("1", "2-3", "4+"), and each kind of helper (adult, helper, sitter, viewer) as ("0", "1", "2+"). Only cats, dogs and horses are named; every other kind of animal is sent as "other". The summary is tied to a random ID created on your device; it is not linked to you, your Apple Account or your device, is replaced every 90 days, and is replaced again if you turn sharing off and back on.
 
 The summary and the small notes are processed by [TelemetryDeck](https://telemetrydeck.com), a privacy-focused analytics service, which further hashes the random ID. No other service receives it. TelemetryDeck's code would add some fields of its own to each one (like language, region, time zone, device model and screen size); the app sends those fields blank and turns off its own session tracking.
 
@@ -57,7 +57,7 @@ Everything you enter — pets, logs, documents, photos, food records — is stor
 Data in iCloud is governed by Apple's privacy policy and protected by your Apple Account. We cannot see or access it. If you turn on Advanced Data Protection in iCloud settings, it is end-to-end encrypted.
 
 ## Sharing
-If you choose to share your Gaggle with household members, the shared data moves directly between your iCloud accounts via Apple. You control who has access and can stop sharing at any time.
+If you choose to share your Gaggle with people you invite, the shared data moves directly between your iCloud accounts via Apple. You control who has access and can stop sharing at any time.
 
 If you export a record (for example a vaccine passport PDF) and send it to a vet, sitter or anyone else, that copy is yours to manage.
 
