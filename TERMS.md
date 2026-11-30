@@ -1,6 +1,6 @@
 # My Gaggle — Terms of Use
 
-_Last updated: November 16, 2026_
+_Last updated: November 22, 2026_
 
 These terms apply to the My Gaggle app ("My Gaggle", "the app"), provided by My Gaggle Team ("we", "us"). By using the app you agree to them. Apple's Standard EULA (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies; if anything here conflicts with it, these terms apply to the extent the law allows.
 
