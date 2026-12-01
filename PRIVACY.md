@@ -87,7 +87,7 @@ If you use the Vet emergency or Call buttons, My Gaggle hands the phone number y
 The call feature is a convenience only. See "Disclaimer and limitation of liability" in our [Terms of Use](TERMS.md): we can't guarantee that a call will connect, that a saved number is correct, or that the app will work at any given moment.
 
 ## Purchases
-Subscriptions and purchases are handled entirely by Apple. We never see your payment details.
+Subscriptions, tips and other purchases are handled entirely by Apple, and you ask Apple for any refund. We never see your payment details.
 
 ## Children
 My Gaggle is not directed at children under 13 and does not knowingly collect information from anyone.

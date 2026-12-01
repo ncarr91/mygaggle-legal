@@ -1,6 +1,6 @@
 # My Gaggle — Terms of Use
 
-_Last updated: November 22, 2026_
+_Last updated: November 30, 2026_
 
 These terms apply to the My Gaggle app ("My Gaggle", "the app"), provided by My Gaggle Team ("we", "us"). By using the app you agree to them. Apple's Standard EULA (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies; if anything here conflicts with it, these terms apply to the extent the law allows.
 
@@ -27,7 +27,7 @@ Your data stays on your device and in your own iCloud account (see the [Privacy 
 The app is provided **"as is" and "as available"**, without warranties of any kind, express or implied, including fitness for a particular purpose, accuracy, reliability, or uninterrupted or error-free operation, to the fullest extent permitted by law.
 
 ## 6. Limitation of liability
-To the fullest extent permitted by law, we won't be liable for any indirect, incidental, special, consequential or punitive damages, or for any loss or harm (including harm to an animal, veterinary costs, or loss of data) arising from or related to your use of, or inability to use, the app — including any failure of a call, reminder, notification, sync, or the app itself. Where liability can't be excluded, our total liability is limited to the amount you paid for the app or subscription in the 12 months before the claim.
+To the fullest extent permitted by law, we won't be liable for any indirect, incidental, special, consequential or punitive damages, or for any loss or harm (including harm to an animal, veterinary costs, or loss of data) arising from or related to your use of, or inability to use, the app — including any failure of a call, reminder, notification, sync, or the app itself. Where liability can't be excluded, our total liability is limited to the amount you paid for the app, a subscription or a tip in the 12 months before the claim.
 
 Some places don't allow some of these limits, so they may not all apply to you.
 
